@@ -88,7 +88,7 @@ Game::Game() :
     stalemateSound = LoadSound("assets/stalemate.mp3");
 
     
-    backgroundTexture = LoadTexture("assets/background.jpg");
+    backgroundTexture = LoadTexture("assets/background.png");
     
     
     menuBackgroundTexture = LoadTexture("assets/Mainmenu.png");
@@ -1207,7 +1207,7 @@ Vector2 Game::BoardToScreen(int x, int y) {
         y = BOARD_SIZE - 1 - y;
     }
 
-    return (Vector2){
+    return Vector2{
         static_cast<float>(offsetX + x * TILE_SIZE),
         static_cast<float>(offsetY + y * TILE_SIZE)
     };
@@ -1218,7 +1218,7 @@ Vector2 Game::GetCenteredPiecePosition(const Piece& piece) {
     Vector2 boardPos = BoardToScreen(piece.GetX(), piece.GetY());
 
     
-    return (Vector2){
+    return Vector2{
         boardPos.x + (TILE_SIZE - piece.GetTexture().width) / 2,
         boardPos.y + (TILE_SIZE - piece.GetTexture().height) / 2
     };

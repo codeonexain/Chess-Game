@@ -55,6 +55,11 @@ public:
     Game();
     ~Game();
 
+    // Generate FEN string for current board state
+    std::string GenerateFEN() const;
+        // Print FEN to console for debugging
+        void PrintFEN() const;
+
     void Run();
     void DrawBoard();
     Vector2 ScreenToBoard(Vector2 screenPos);

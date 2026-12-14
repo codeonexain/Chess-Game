@@ -12,16 +12,10 @@
 static const int TILE_SIZE = 80;
 static const int BOARD_SIZE = 8;
 int main() {
-    InitWindow(1920,1080, "Chess with Raylib");
+    SetConfigFlags(FLAG_WINDOW_MAXIMIZED); // Maximize window before initialization
+    InitWindow(1800,1000, "Chess with Raylib");
     SetTargetFPS(60);
     Game chessGame;
     chessGame.Run();
     return 0;
 }
-
-
-
-
-
-
-
